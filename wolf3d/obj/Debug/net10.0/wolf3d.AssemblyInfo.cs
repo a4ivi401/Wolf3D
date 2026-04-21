@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("wolf3d")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb7117672cb7f6ce9de67b61f42c53a49b33e689")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2603148c57f1976f50801a582bfa7a42597d019c")]
 [assembly: System.Reflection.AssemblyProductAttribute("wolf3d")]
 [assembly: System.Reflection.AssemblyTitleAttribute("wolf3d")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

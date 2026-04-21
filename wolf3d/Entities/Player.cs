@@ -37,4 +37,32 @@ public class Player : GameObject
             Y = nextY;
         }
     }
+
+    public void Interact(Map map)
+    {
+        double dirX = Math.Cos(Angle);
+        double dirY = Math.Sin(Angle);
+            
+        double distance = 0;
+        
+        while (distance < 2.5)
+        {
+            distance += 0.1;
+                
+            int testX = (int)(X + dirX * distance);
+            int testY = (int)(Y + dirY * distance);
+
+            int cell = map.GetCell(testX, testY);
+
+            if (cell == 2)
+            {
+                map.SetCell(testX, testY, 0);
+                return;
+            }
+            else if (cell == 1 || cell == 3 || cell == 4)
+            {
+                return; 
+            }
+        }
+    }
 }

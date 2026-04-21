@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cZ3tIe8+icw=",
+  "success": true,
+  "projectFilePath": "/Users/a4ivi4/RiderProjects/Wolf3d/wolf3d/wolf3d.csproj",
+  "expectedPackageFiles": [
+    "/Users/a4ivi4/.nuget/packages/raylib-cs/7.0.2/raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

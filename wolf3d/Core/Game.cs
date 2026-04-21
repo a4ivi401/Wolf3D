@@ -18,7 +18,7 @@ public class Game
     public Game()
     {
         _map = new Map();
-        _player = new Player {X = 2.5, Y = 2.5, Angle = 0};
+        _player = new Player {X = 1.5, Y = 8.5, Angle = 0};
         _renderer = new Renderer(800, 600);
     }
 
